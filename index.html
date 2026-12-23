@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deepak Srinivas, test automation engineer</title>
+<meta name="description" content="Deepak Srinivas tests the software behind trains, phone networks and storage arrays. Projects with tests you can run, and break.">
+<link rel="canonical" href="https://deepaksrinivasg.github.io/Portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deepak Srinivas, test automation engineer">
+<meta property="og:description" content="Projects with tests you can run, and break.">
+<meta property="og:url" content="https://deepaksrinivasg.github.io/Portfolio/">
+<meta property="og:image" content="https://deepaksrinivasg.github.io/Portfolio/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Deepak Srinivas","jobTitle":"Software Systems Engineer","worksFor":{"@type":"Organization","name":"Hewlett Packard Enterprise"},"address":{"@type":"PostalAddress","addressLocality":"Durham","addressRegion":"NC","addressCountry":"US"},"url":"https://deepaksrinivasg.github.io/Portfolio/","sameAs":["https://www.linkedin.com/in/deepak-srinivas-g/","https://github.com/DeepakSrinivasG"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="stage" id="top">
+  <div class="scene" aria-hidden="true"><div class="sun"></div><div class="city"></div><div class="sea"></div><div class="palm p1"></div><div class="palm p2"></div><div class="palm p3"></div><div class="palm p4"></div></div>
+  <header class="top wrap">
+    <a class="name" href="#top">Deepak Srinivas</a><span class="role1">Test automation engineer</span>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#tools">Tools</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="plain" type="button">Night</button>
+  </header>
+
+  <section class="hero wrap" id="intro" aria-labelledby="h1">
+    <h1 id="h1">I test the software that trains, phone networks and storage arrays run on.</h1>
+    <div class="lead">
+      <p>I'm Deepak, a software systems engineer at Hewlett Packard Enterprise in Durham, North Carolina. I've spent 11 years in test automation, mostly in Python.</p>
+      <p>At Union Pacific I built the automation team and cut the analysis of a lab run from 3 days to under 1 hour. Below, drive through my career and run the kind of tests I write.</p>
+      <p class="actions"><a class="btn" href="resume.pdf">Resume (PDF)</a><a class="btn ghost" href="#drivebox">Drive through my career</a><a class="btn ghost" href="mailto:deepaksrinivas555@gmail.com">Email me</a></p>
+    </div>
+  </section>
+</div>
+
+<main id="main">
+  <section class="logos" aria-label="Companies whose systems I have tested"><div class="wrap">
+    <p>Companies whose systems I've tested</p>
+    <ul>
+      <li><img src="images/logos/hpe.png" width="276" height="80" style="height:30px" alt="">Hewlett Packard<br>Enterprise</li>
+      <li><img src="images/logos/union-pacific.png" width="209" height="240" style="height:68px" alt="Union Pacific"></li>
+      <li><img src="images/logos/cisco.png" width="303" height="160" style="height:50px" alt="Cisco"></li>
+      <li><img src="images/logos/xerox.png" width="461" height="130" style="height:42px" alt="Xerox"></li>
+    </ul></div></section>
+  <section class="drive" id="drive" aria-labelledby="drive-h">
+    <div class="wrap drivehead"><h2 id="drive-h">Drive through my career</h2><p>Tap Drive for the next stop, or hold it to cruise. You can also swipe the road or use arrow keys. Press anything with an orange marker to see what I did there.</p></div>
+    <div id="drivebox"><div class="world" id="world"></div>
+    <div class="wrap drivebar"><button class="btn" type="button" id="wback">Reverse</button><ol id="wstops"></ol><button class="btn" type="button" id="wgo">Drive</button></div></div>
+  </section>
+
+  <section class="sim" id="train" aria-labelledby="train-h">
+    <h2 id="train-h" class="vh">Train control test</h2>
+    <div class="wanted" id="wanted" role="img" aria-label="0 of 4 checks failed"></div>
+    <div id="track" class="track" role="img" aria-label="Chart of train speed against the speed limit over a 24 mile run, with a work zone and a stop."></div>
+    <div class="land">
+      <div class="wrap simgrid">
+        <form id="train-form">
+          <fieldset>
+            <legend>What should go wrong?</legend>
+            <label><input type="radio" name="fault" value="none" checked> Nothing, run it clean</label>
+            <label><input type="radio" name="fault" value="drop"> Drop the work zone message</label>
+            <label><input type="radio" name="fault" value="heavy"> Make the train heavier than reported</label>
+          </fieldset>
+          <button class="btn" type="submit">Run the train</button>
+        </form>
+        <div>
+          <ul class="checks" id="train-checks"></ul>
+          <p class="verdict" id="train-verdict" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="land story" aria-labelledby="up-h">
+    <div class="wrap two">
+      <div>
+        <h2 id="up-h">Union Pacific: testing the system that drives the train</h2>
+        <p>The Energy Management System runs on the locomotive, on top of Positive Train Control (PTC). It drives the train on its own, saving fuel while it handles work zones, crossings and track conditions.</p>
+        <p>When I joined through Concentrix in December 2022, testing was manual and I was the only automation engineer. I built the Python framework from nothing, and by the time I left in August 2026 I was leading the automation team.</p>
+      </div>
+      <div>
+        <p class="figure"><strong>3 days to under 1 hour</strong> to analyze a lab run, once plots and reports were generated automatically.</p>
+        <ul>
+          <li>Simulators that behave like locomotive control modules in production</li>
+          <li>Tools that override and reroute messages, like the dropped one above</li>
+          <li>Interface and message checks across two regression suites, LCCM and EMSE</li>
+          <li>Gamechanger Award from Concentrix, with recognition from the client</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="paper" id="projects">
+  <section class="wrap project" id="failover" aria-labelledby="nim-h">
+    <div class="text">
+      <h2 id="nim-h">HPE Nimble Storage: pull a controller, lose nothing</h2>
+      <p>A storage array has two controllers. When one dies, the other has to take over before anything writing to it notices.</p>
+      <p>At MSys Technologies I automated those cases for HPE: automatic failover, high availability, group merge and synchronous replication, over iSCSI and Fibre Channel.</p>
+      <p>I also built a tool that checks a testbed is ready before a run starts, and a Flask dashboard for JIRA. Each one won an HPE Nimble Hack Day award.</p>
+    </div>
+    <div class="demo">
+      <div id="array" class="canvas" role="img" aria-label="A host writing to a storage array through controller A, with controller B on standby."></div>
+      <div class="controls">
+        <label><input type="checkbox" id="standby"> Break the standby first</label>
+        <button class="btn" type="button" id="pull">Pull controller A</button>
+      </div>
+      <ul class="checks" id="array-checks"></ul>
+      <p class="verdict" id="array-verdict" role="status"></p>
+    </div>
+  </section>
+
+  <section class="wrap project" id="locators" aria-labelledby="int-h">
+    <div class="text">
+      <h2 id="int-h">Cisco Intersight: 200 scripts, one redesign</h2>
+      <p>Intersight is Cisco's cloud platform for running servers. When its interface was redesigned, I moved more than 200 Selenium scripts across to the new one.</p>
+      <p>Scripts break in a redesign when they find a button by where it sits or what color it is. Switch the theme and see which locators survive, or write your own.</p>
+      <p>I also wrote interface and REST API suites, plus new libraries for QALI, Cisco's Python test framework, covering chassis, blade and rack servers.</p>
+    </div>
+    <div class="demo">
+      <fieldset class="seg"><legend class="vh">Interface theme</legend>
+        <label><input type="radio" name="ui" value="old" checked><span>Old interface</span></label>
+        <label><input type="radio" name="ui" value="new"><span>New interface</span></label>
+      </fieldset>
+      <div id="mock" class="mock"></div>
+      <p class="goal">Goal: find the Deploy button.</p>
+      <ul class="checks locs" id="loc-checks"></ul>
+      <form id="loc-form">
+        <label for="loc">Your own CSS selector or XPath</label>
+        <div class="row"><input id="loc" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="[data-id=deploy]"><button class="btn" type="submit">Try it</button></div>
+        <p class="verdict" id="loc-verdict" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap project" id="call" aria-labelledby="cucm-h">
+    <div class="text">
+      <h2 id="cucm-h">Cisco phone systems: did the call connect?</h2>
+      <p>Unified Communications Manager sets up calls for whole companies. Each call is a short conversation between two phones and the server, and a test has to read every line of it.</p>
+      <p>At HCL Technologies I installed clusters, set up voice gateways on SIP, MGCP and H.323, and tested IP phones, Jabber and Meeting Server, including on Android and iOS.</p>
+      <p>I earned my CCNA here, and the Cisco-HCL Automation Champion Award.</p>
+    </div>
+    <div class="demo">
+      <fieldset class="seg"><legend class="vh">Call scenario</legend>
+        <label><input type="radio" name="sip" value="ok" checked><span>Answered</span></label>
+        <label><input type="radio" name="sip" value="busy"><span>Line busy</span></label>
+        <label><input type="radio" name="sip" value="codec"><span>No shared codec</span></label>
+      </fieldset>
+      <div id="ladder" class="canvas" role="img" aria-label="SIP messages passing between phone A, the call manager and phone B."></div>
+      <div class="controls"><button class="btn" type="button" id="dial">Place the call</button></div>
+      <p class="verdict" id="sip-verdict" role="status"></p>
+    </div>
+  </section>
+
+  <section class="wrap project" aria-labelledby="scan-h">
+    <div class="text">
+      <h2 id="scan-h">ScanItKnowIt: my first AI project</h2>
+      <p>A web app for your phone. Point the camera at a food or cosmetic product and it explains the nutrition facts, flags ingredients using US, UK and European standards, sums up what people say on Reddit, and answers questions.</p>
+      <p><a href="https://scanitknowit.com">Open ScanItKnowIt.com</a></p>
+    </div>
+    <div class="demo">
+      <div class="scan" id="scan">
+        <svg viewBox="0 0 200 300" aria-hidden="true"><rect x="6" y="4" width="188" height="292" rx="24" fill="#0f0d22" stroke="#6d6ba6" stroke-width="4"/><rect x="18" y="26" width="164" height="246" rx="8" fill="#5b3a78"/><rect x="58" y="70" width="84" height="150" rx="4" fill="#ffb765"/><rect x="58" y="70" width="84" height="34" fill="#fff"/><circle cx="100" cy="146" r="24" fill="#fff"/><path d="M88 146q12-22 24 0-12 22-24 0Z" fill="#2c6b64"/><path d="M68 188h64M68 198h64M68 208h40" stroke="#17152e" stroke-width="4"/><path d="M36 74V48H62M138 48h26v26M164 222v26h-26M62 248H36v-26" fill="none" stroke="#fff" stroke-width="5"/><path class="beamline" d="M30 54h140" stroke="#59e3d5" stroke-width="6"/></svg>
+        <ul><li>Nutrition facts, explained</li><li>Ingredients checked against US, UK and European standards</li><li>Pros and cons from Reddit</li><li>A chatbot for your questions</li></ul>
+      </div>
+      <div class="controls"><span>An illustration of what the app returns</span><button class="btn" type="button" id="scan-btn">Scan the sample</button></div>
+    </div>
+  </section>
+  <p class="wrap note">The tests on this page are simplified models. They contain no client code or data.</p>
+  </div>
+
+  <section class="mist" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="menuhead"><h2 id="exp-h">Experience</h2><button class="btn ghost" type="button" data-phone>Ask about my experience</button></div>
+      <div class="menu">
+      <div class="tabs" role="tablist" aria-label="Experience">
+        <button role="tab" type="button" id="t1" aria-controls="p1" aria-selected="true">Jobs</button>
+        <button role="tab" type="button" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Awards</button>
+        <button role="tab" type="button" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Certifications</button>
+      </div>
+      <div class="pane" id="p1" role="tabpanel" aria-labelledby="t1">
+
+      <ol class="jobs" id="jobs">
+        <li data-job="HPE, Software Systems Engineer">
+          <details name="job"><summary><span class="when">Aug 2026 to now</span><span class="role"><b>Software Systems Engineer</b> Hewlett Packard Enterprise</span><span class="where">Durham, NC</span><span class="chip"><img src="images/logos/hpe.png" alt="Hewlett Packard Enterprise logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul><li>Working in Python on storage systems.</li></ul></div></details>
+        </li>
+        <li data-job="Union Pacific, Senior SDET">
+          <details name="job" open><summary><span class="when">Dec 2022 to Aug 2026</span><span class="role"><b>Senior SDET</b> Concentrix, for Union Pacific Railroad</span><span class="where">Omaha, NE</span><span class="chip"><img src="images/logos/union-pacific.png" alt="Union Pacific logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul>
+            <li>Joined as the only automation engineer and built the test framework from scratch where testing had been manual.</li>
+            <li>Led the automation team, including offshore engineers, across test planning, execution and reporting.</li>
+            <li>Automated plots and reports for lab runs with Pandas and Matplotlib, cutting analysis from 3 days to under 1 hour.</li>
+            <li>Built simulators to test locomotive control modules against realistic production behavior.</li>
+            <li>Built message override simulators and routing tools that mirror the production environment.</li>
+            <li>Automated Windows desktop interface and message validation with PyAutoGUI and PyWinAuto, across the LCCM and EMSE regression suites.</li>
+            <li>Won the Gamechanger Award at Concentrix, with recognition from the client.</li>
+          </ul></div></details>
+        </li>
+        <li data-job="Cisco Intersight, Python Engineer">
+          <details name="job"><summary><span class="when">Jan to Nov 2022</span><span class="role"><b>Python Engineer, QA</b> Cisco Intersight, contract</span><span class="where">San Jose, CA, remote</span><span class="chip"><img src="images/logos/cisco.png" alt="Cisco logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul>
+            <li>Migrated more than 200 Selenium scripts to the redesigned Intersight interface using XPath and CSS selectors.</li>
+            <li>Wrote Python tests for chassis, blade and rack server integration across hardware models.</li>
+            <li>Built interface and REST API test suites, and new libraries, for Cisco's QALI Python framework.</li>
+            <li>Tested released features through the API with Postman and raised defects in CDETS and JIRA.</li>
+            <li>Planned and tracked tests in TIMS, and managed Git branches and pull requests in Bitbucket.</li>
+            <li>Gave feature demos to stakeholders and internal teams.</li>
+          </ul></div></details>
+        </li>
+        <li data-job="HPE Nimble Storage, Senior Software Engineer">
+          <details name="job"><summary><span class="when">Feb 2019 to Dec 2021</span><span class="role"><b>Senior Software Engineer, QA Automation</b> MSys Technologies, for HPE Nimble Storage</span><span class="where">Chennai, India</span><span class="chip"><img src="images/logos/hpe.png" alt="Hewlett Packard Enterprise logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul>
+            <li>Automated storage workflows: group merge, automatic failover, high availability and synchronous replication.</li>
+            <li>Tested storage arrays over iSCSI and Fibre Channel, across RAID levels and SAN features, with vdBench and Thumper.</li>
+            <li>Ran and maintained the Python and Selenium regression framework and reported results to the client.</li>
+            <li>Set up Selenium Grid to run tests in Chrome, Edge and Firefox.</li>
+            <li>Built a testbed validation tool that confirms an environment is ready before tests start.</li>
+            <li>Built a JIRA dashboard web portal in Python Flask that cut manual defect tracking.</li>
+            <li>Maintained Jenkins servers and set up automation jobs, with test cases kept in TestRail.</li>
+            <li>Won the HPE Nimble Hack Day Innovation Award twice, and the Performance Excellence Award from the HPE client.</li>
+          </ul></div></details>
+        </li>
+        <li data-job="Cisco CUCM, Test Engineer">
+          <details name="job"><summary><span class="when">Aug 2016 to Feb 2019</span><span class="role"><b>System and Automation Test Engineer</b> HCL Technologies, for Cisco Unified Communications Manager</span><span class="where">Chennai, India</span><span class="chip"><img src="images/logos/cisco.png" alt="Cisco logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul>
+            <li>System tested Cisco IP Phones and Jabber across functional, regression and integration cycles.</li>
+            <li>Installed and configured clusters of CUCM, Unity Connection, UCCX, Meeting Server and Jabber.</li>
+            <li>Configured IOS voice gateways running SIP, MGCP and H.323, plus Cisco routers and switches for networking.</li>
+            <li>Tested Jabber and Meeting Server on Android and iOS mobile devices.</li>
+            <li>Validated SOAP and REST API services with Python and Postman.</li>
+            <li>Earned the CCNA certification and won the Cisco-HCL Automation Champion Award.</li>
+          </ul></div></details>
+        </li>
+        <li data-job="Xerox, Software Engineer">
+          <details name="job"><summary><span class="when">Oct 2015 to Aug 2016</span><span class="role"><b>Software Engineer, Integration Testing</b> HCL Technologies, for Xerox FreeFlow Print Server</span><span class="where">Chennai, India</span><span class="chip"><img src="images/logos/xerox.png" alt="Xerox logo"></span></summary><div class="body"><div class="shot" aria-hidden="true"></div><ul>
+            <li>Validated builds in continuous integration by installing the product and running the hourly tests.</li>
+            <li>Worked on performance and regression suites in Java, Selenium and TestNG, and added new cases to the nightly run.</li>
+            <li>Traced failures to their cause and held back code promotions until they were fixed.</li>
+            <li>Set up Jenkins projects for hourly and nightly tests.</li>
+            <li>Helped move servers and automation infrastructure during the Xerox to EFI transition.</li>
+          </ul></div></details>
+        </li>
+      </ol>
+
+      </div>
+      <div class="pane" id="p2" role="tabpanel" aria-labelledby="t2" hidden><h3 class="vh">Awards</h3>
+      <ul class="plainlist">
+        <li><b>Gamechanger Award</b> Concentrix, with recognition from Union Pacific</li>
+        <li><b>Hack Day Innovation Award, twice</b> HPE Nimble Storage</li>
+        <li><b>Performance Excellence Award</b> Recognition from the HPE client</li>
+        <li><b>Automation Champion Award</b> Cisco-HCL</li>
+      </ul>
+      </div>
+      <div class="pane" id="p3" role="tabpanel" aria-labelledby="t3" hidden><h3 class="vh">Certifications</h3>
+      <ul class="plainlist">
+        <li><b>CCNA, Routing and Switching</b> Cisco</li>
+        <li><b>C and C++ application development</b> Six-month program at HCL Technologies</li>
+      </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <h2 id="tools-h">What I used, and where</h2>
+      <div class="wheelrow">
+        <div id="wheel" class="wheel" role="listbox" tabindex="0" aria-label="Tools. Use the arrow keys to pick one."></div>
+        <div class="usedin"><p id="tool-name" class="toolname" role="status"></p><ul id="used"></ul></div>
+      </div>
+      <details class="all"><summary>Show every tool in a table</summary>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="tools-h"><table id="matrix"></table></div></details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="con-h">
+    <div class="wrap two">
+      <img class="snap" src="images/deepak-locomotive.webp" width="420" height="435" loading="lazy" alt="Deepak in a yellow hard hat, safety glasses and hi-vis vest, standing beside a Union Pacific locomotive.">
+      <div>
+        <h2 id="con-h">Got something hard to test?</h2>
+        <p>Email is the quickest way to reach me.</p>
+        <p class="mail"><a href="mailto:deepaksrinivas555@gmail.com">deepaksrinivas555@gmail.com</a></p>
+        <p class="links"><a href="tel:+17792348947">(779) 234-8947</a> <a href="https://www.linkedin.com/in/deepak-srinivas-g/">LinkedIn</a> <a href="https://github.com/DeepakSrinivasG">GitHub</a> <a href="resume.pdf">Resume (PDF)</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="land">
+  <div class="wrap two">
+    <div>
+      <h2>I test my own page, too</h2>
+      <p>These checks run on this page, in your browser, when you press the button.</p>
+      <button class="btn" type="button" id="selftest">Test this page</button>
+    </div>
+    <div>
+      <ul class="checks" id="self-checks"></ul>
+      <p class="verdict" id="self-verdict" role="status"></p>
+    </div>
+  </div>
+</footer>
+<nav class="map" id="map" aria-label="Page map"></nav>
+
+<button class="phonebtn" id="phone-btn" type="button" data-phone aria-expanded="false" aria-controls="phone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.500 18.500h3" stroke="currentColor" stroke-width="2"/></svg>Ask me</button>
+<section class="phone" id="phone" role="dialog" aria-label="Ask Deepak" hidden>
+  <div class="phtop"><b>Deepak</b><button class="plain" type="button" id="phone-close">Close</button></div>
+  <div class="thread" id="thread" role="log" tabindex="0" aria-label="Messages">
+    <p class="in">Ask about my experience. I answer with lines from this page.</p>
+  </div>
+  <div class="tries"><button type="button">Have you worked with storage?</button><button type="button">Do you know Jenkins?</button><button type="button">What awards have you won?</button></div>
+  <form id="ask"><label class="vh" for="q">Your question</label><input id="q" type="text" autocomplete="off" placeholder="Have you led a team?"><button class="btn" type="submit">Send</button></form>
+  <p class="phlinks"><a href="tel:+17792348947">Call</a><a href="mailto:deepaksrinivas555@gmail.com">Email</a></p>
+</section>
+<script src="js/site.js" defer></script>
+<script src="js/drive.js" defer></script>
+</body>
+</html>

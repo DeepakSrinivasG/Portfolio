@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Phone preview, Deepak's portfolio</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#dfe3ea;color:#17152e;font:500 16px/1.4 Arial,sans-serif;padding:20px}h1{font-size:22px;margin:0 0 4px}p{margin:0 0 16px}.bar{position:sticky;top:0;z-index:2;background:#dfe3ea;padding:8px 0;display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}button{font:inherit;min-height:44px;padding:0 16px;border:2px solid #17152e;background:#fff;border-radius:6px;cursor:pointer}button:hover{background:#17152e;color:#fff}.row{display:flex;gap:28px;align-items:flex-start;overflow-x:auto;padding-bottom:20px}figure{margin:0;flex:none}figcaption{margin-bottom:8px;font-weight:700}.ph{border:10px solid #17152e;border-radius:34px;overflow:hidden;background:#17152e}iframe{display:block;border:0;background:#17152e}</style>
+<h1>Phone preview</h1><p>Each screen is the real site and works on its own. Scroll and click inside it. The buttons move all of them together.</p>
+<div class="bar"><button data-to="top">Top</button><button data-to="drivebox">Drive</button><button data-to="train">Train test</button><button data-to="projects">Projects</button><button data-to="experience">Experience</button><button data-to="tools">Tools</button><button data-to="contact">Contact</button><button id="re">Reload all</button></div>
+<div class="row" id="row"></div>
+<script>
+const sizes=[['Small phone',320,640],['iPhone size',390,844],['Large Android',412,915],['Tablet',768,1024],['Phone sideways',844,390]];
+row.innerHTML=sizes.map(([n,w,h])=>`<figure><figcaption>${n}, ${w} x ${h}</figcaption><div class="ph"><iframe src="index.html" title="${n}" width="${w}" height="${h}"></iframe></div></figure>`).join('');
+const fr=[...document.querySelectorAll('iframe')];
+document.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>fr.forEach(f=>{const w=f.contentWindow,e=f.contentDocument.getElementById(b.dataset.to);if(e)w.scrollTo({top:e.getBoundingClientRect().top+w.scrollY,behavior:'instant'})}));
+re.onclick=()=>fr.forEach(f=>f.contentWindow.location.reload());
+</script></html>
